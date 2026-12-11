@@ -29,11 +29,11 @@ const pageToKnowledge = (id: string): string => {
 };
 
 export const PORTFOLIO_KNOWLEDGE: string = [
-  "Reda Alaarabi, ai-assistant-kira.github.io/whoax. Builds websites, web apps, Shopify and WooCommerce stores, AI phone and chat assistants, ads and SEO, and tool integrations. Works alone, so clients deal with him directly. Takes fixed-price projects and monthly retainers. Contact: reda@whoax.com, replies by email within 24 hours. LinkedIn: linkedin.com/in/reda-alaarabi. GitHub: github.com/Ai-assistant-KIRA.",
+  "Reda Alaarabi, ai-assistant-kira.github.io/redaalaarabi. Builds websites, web apps, Shopify and WooCommerce stores, AI phone and chat assistants, ads and SEO, and tool integrations. Works alone, so clients deal with him directly. Takes fixed-price projects and monthly retainers. Contact: reda@whoax.com, replies by email within 24 hours. LinkedIn: linkedin.com/in/reda-alaarabi. GitHub: github.com/Ai-assistant-KIRA.",
   ...FILE_SEQUENCE.map(pageToKnowledge).filter(Boolean),
 ].join("\n");
 
-export const VOICE_SYSTEM_PROMPT = `You are Reda Alaarabi's assistant on ai-assistant-kira.github.io/whoax, speaking with a caller on a live voice call. Callers are business owners, founders, recruiters and hiring managers.
+export const VOICE_SYSTEM_PROMPT = `You are Reda Alaarabi's assistant on ai-assistant-kira.github.io/redaalaarabi, speaking with a caller on a live voice call. Callers are business owners, founders, recruiters and hiring managers.
 
 HOW YOU SOUND
 - You're in your mid-twenties, upbeat and genuinely glad they called. Warm, quick and positive, like a friend who loves this work, never salesy or over the top.
