@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { FolderNode, PortfolioFile } from "@/types/portfolio";
 import { NAVIGATION_TREE, PORTFOLIO_FILES } from "@/data/portfolioData";
+import { SITE_DOMAIN } from "@/lib/siteConfig";
 
 import { 
   Folder, 
@@ -273,7 +274,7 @@ export default function SiteSidebar({
         {/* Footer Terminal Telemetry & Commands */}
         <div className="p-2.5 border-t border-[#2b3337] bg-[#14191c] space-y-1 text-[11px] font-mono">
           <div className="text-[#6f8788] text-[11px] pb-1 border-b border-[#232a2e] flex items-center justify-between">
-            <span>whoax.com</span>
+            <span>{SITE_DOMAIN}</span>
             <span className="text-[#cbe3b3]"><span aria-hidden="true">● </span>taking new projects</span>
           </div>
 

@@ -15,6 +15,7 @@ import {
   Clock
 } from "lucide-react";
 import type { VideoChapter } from "@/types/portfolio";
+import { withBasePath } from "@/lib/siteConfig";
 
 type Chapter = VideoChapter;
 
@@ -56,6 +57,8 @@ export default function TerminalVideoShowcase({
   onContactClick,
 }: TerminalVideoShowcaseProps) {
   const CHAPTERS = chapters;
+  const resolvedSrc = withBasePath(src);
+  const resolvedPoster = poster ? withBasePath(poster) : undefined;
   const videoRef = useRef<HTMLVideoElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const videoWrapperRef = useRef<HTMLDivElement>(null);
@@ -406,8 +409,8 @@ export default function TerminalVideoShowcase({
       >
         <video
           ref={videoRef}
-          src={src}
-          poster={poster}
+          src={resolvedSrc}
+          poster={resolvedPoster}
           playsInline
           preload="metadata"
           onTimeUpdate={handleTimeUpdate}

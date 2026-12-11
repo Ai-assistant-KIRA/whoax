@@ -291,16 +291,8 @@ textarea {
 .bg-dm-surface2 { background-color: #374145 !important; }
 .border-dm-surface2 { border-color: #374145 !important; }
 
-@font-face {
-  font-family: "Iosevka Term NF";
-  src: url("/fonts/IosevkaTermNF-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
-  --font-ui: "Iosevka Term NF", "SF Mono", "Fira Code", monospace;
+  --font-ui: var(--font-iosevka-term), "SF Mono", "Fira Code", monospace;
   --line-numbers-width: 5ch;
   --sidebar-width: 36ch;
   --line-height: 1.357rem;

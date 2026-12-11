@@ -3,6 +3,7 @@
 import React from "react";
 import { ArrowUpRight } from "lucide-react";
 import type { GalleryShot } from "@/types/portfolio";
+import { withBasePath } from "@/lib/siteConfig";
 
 interface ProjectGalleryProps {
   shots: GalleryShot[];
@@ -63,14 +64,16 @@ function Shot({
   sizes: string;
   eager?: boolean;
 }) {
-  const srcSet = shot.srcSmall
-    ? `${shot.srcSmall} 960w, ${shot.src} ${shot.width}w`
+  const fullSrc = withBasePath(shot.src);
+  const smallSrc = shot.srcSmall ? withBasePath(shot.srcSmall) : undefined;
+  const srcSet = smallSrc
+    ? `${smallSrc} 960w, ${fullSrc} ${shot.width}w`
     : undefined;
 
   return (
     <figure className="group min-w-0">
       <a
-        href={shot.src}
+        href={fullSrc}
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`Open full-size screenshot: ${shot.alt}`}
@@ -78,7 +81,7 @@ function Shot({
       >
         {/* eslint-disable-next-line @next/next/no-img-element -- static export; pre-sized WebP variants */}
         <img
-          src={shot.srcSmall ?? shot.src}
+          src={smallSrc ?? fullSrc}
           srcSet={srcSet}
           sizes={sizes}
           width={shot.width}

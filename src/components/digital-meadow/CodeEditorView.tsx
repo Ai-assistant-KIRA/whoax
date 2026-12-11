@@ -7,6 +7,7 @@ import TextWaveReveal from "./TextWaveReveal";
 import VoiceAudioPreview from "./VoiceAudioPreview";
 import TerminalVideoShowcase from "./TerminalVideoShowcase";
 import ProjectGallery from "./ProjectGallery";
+import { SITE_DOMAIN } from "@/lib/siteConfig";
 
 interface CodeEditorViewProps {
   file: PortfolioFile;
@@ -231,7 +232,7 @@ export default function CodeEditorView({
       {/* Desktop-Only Top Breadcrumb & Minimalist Text Telemetry Bar */}
       <header className="hidden md:flex sticky top-0 z-30 items-center justify-between px-4 py-2 border-b border-[#374145] bg-[#1a2024]/90 backdrop-blur-md">
         <div className="flex items-center gap-2 text-[#adc9bc] text-[12px] truncate">
-          <span className="text-[#f8f9e8] font-bold">whoax.com</span>
+          <span className="text-[#f8f9e8] font-bold">{SITE_DOMAIN}</span>
           <span className="text-[#6f8788]">/</span>
           <span className="text-[#839e9a]">{file.category}</span>
           <span className="text-[#6f8788]">/</span>
@@ -526,7 +527,7 @@ export default function CodeEditorView({
                 <div className="flex items-center gap-2">
                   <span className="text-[#cbe3b3] font-bold">NORMAL</span>
                   <span>·</span>
-                  <span className="text-[#adc9bc]">whoax.com/{file.name}</span>
+                  <span className="text-[#adc9bc]">{SITE_DOMAIN}/{file.name}</span>
                   <span>·</span>
                   <span>utf-8</span>
                 </div>

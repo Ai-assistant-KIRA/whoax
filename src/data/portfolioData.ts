@@ -1,4 +1,5 @@
 import { PortfolioFile, FolderNode } from "@/types/portfolio";
+import { SITE_DOMAIN, SITE_URL } from "@/lib/siteConfig";
 
 export const PORTFOLIO_FILES: Record<string, PortfolioFile> = {
   "readme": {
@@ -7,11 +8,11 @@ export const PORTFOLIO_FILES: Record<string, PortfolioFile> = {
     path: "/README.md",
     icon: "FileCode",
     category: "root",
-    title: "Reda Alaarabi · whoax.com",
+    title: `Reda Alaarabi · ${SITE_DOMAIN}`,
     subtitle: "I build websites, online stores and AI phone assistants for businesses. Seven years in, and you deal with me directly.",
     lastUpdated: "2026-10-15",
     tags: ["WebDev", "Cloud", "eCommerce", "VoiceAgents", "SEO", "Ads", "APIs"],
-    content: `# Reda Alaarabi · whoax.com
+    content: `# Reda Alaarabi · ${SITE_DOMAIN}
 I'm Reda. I build websites, web apps, online stores and AI phone assistants for businesses that judge a website by the customers it brings in. In seven years I've shipped work for restaurants, medical and dental clinics, law firms, real estate agencies, a flight booking company, clothing brands, software startups and busy online shops.
 
 [ WHY WORK WITH ME ]
@@ -48,7 +49,7 @@ Use the file list on the left. The about folder covers how I work, capabilities 
       timeline: "2018 to today",
       impact: "7+ years · Ten industries · Phone replies in under 0.6\u00a0s",
       stack: ["Next.js", "TypeScript", "Shopify Plus", "WooCommerce", "AWS", "Twilio", "PostgreSQL"],
-      liveUrl: "https://whoax.com",
+      liveUrl: SITE_URL,
       videoPreview: {
         src: "/portfolio-intro.mp4",
         title: "Meet Reda in 70 Seconds",
@@ -63,11 +64,11 @@ Use the file list on the left. The about folder covers how I work, capabilities 
     path: "/INTRO_VIDEO.mp4",
     icon: "Video",
     category: "root",
-    title: "Intro Video · whoax.com",
+    title: `Intro Video · ${SITE_DOMAIN}`,
     subtitle: "Seventy seconds on what I build and why businesses hire me.",
     lastUpdated: "2026-10-15",
     tags: ["Video", "Overview", "EpidemicSound", "GSAP"],
-    content: `# Intro Video · whoax.com
+    content: `# Intro Video · ${SITE_DOMAIN}
 A short overview for business owners and hiring teams. Use the chapter buttons under the player to jump to a section.
 
 [ CHAPTERS ]
@@ -95,7 +96,7 @@ A short overview for business owners and hiring teams. Use the chapter buttons u
         title: "Meet Reda in 70 Seconds",
         durationSec: 70,
       },
-      liveUrl: "https://whoax.com",
+      liveUrl: SITE_URL,
     },
   },
 
@@ -751,7 +752,7 @@ I take fixed-price projects and monthly retainers: websites, web apps, store add
 * Email: [reda@whoax.com](mailto:reda@whoax.com)
 * LinkedIn: [linkedin.com/in/reda-alaarabi](https://www.linkedin.com/in/reda-alaarabi/)
 * GitHub: [github.com/Ai-assistant-KIRA](https://github.com/Ai-assistant-KIRA)
-* Website: [whoax.com](https://whoax.com)
+* Website: [${SITE_DOMAIN}](${SITE_URL})
 
 [ WAYS TO WORK TOGETHER ]
 * Fixed-price project: a new website, app, plugin, phone assistant or tracking setup, with clear deliverables, milestones and one agreed price.
@@ -767,7 +768,7 @@ You'll get a straight answer by email within 24 hours, without a discovery call 
     meta: {
       timeline: "Available now",
       impact: "Reply within 24 hours · Fixed quotes · Honest advice",
-      liveUrl: "https://whoax.com",
+      liveUrl: SITE_URL,
     },
   },
 };

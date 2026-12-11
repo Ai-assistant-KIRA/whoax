@@ -12,8 +12,7 @@
  */
 
 const ALLOWED_ORIGINS = new Set([
-  "https://whoax.com",
-  "https://www.whoax.com",
+  "https://ai-assistant-kira.github.io",
   "http://localhost:3000",
 ]);
 

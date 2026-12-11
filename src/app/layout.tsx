@@ -3,6 +3,7 @@ import { Unbounded, IBM_Plex_Mono, Geist } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import { cn } from "@/lib/utils";
+import { SITE_DOMAIN, SITE_URL } from "@/lib/siteConfig";
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
@@ -36,18 +37,26 @@ const generalSans = localFont({
   display: "swap",
 });
 
+const iosevkaTerm = localFont({
+  src: "../../public/fonts/IosevkaTermNF-Regular.woff2",
+  weight: "400",
+  style: "normal",
+  variable: "--font-iosevka-term",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://whoax.com"),
+  metadataBase: new URL(SITE_URL),
   referrer: "strict-origin-when-cross-origin",
   title: "Reda Alaarabi · Websites, Online Stores & AI Phone Assistants",
   description:
     "I build fast websites, web apps, Shopify and WooCommerce stores, and AI phone assistants for businesses. Seven years of work across ten industries, and you deal with me directly.",
   openGraph: {
-    title: "Reda Alaarabi · whoax.com",
+    title: `Reda Alaarabi · ${SITE_DOMAIN}`,
     description:
       "Fast websites, online stores and AI phone assistants for businesses, built and looked after by one engineer.",
-    url: "https://whoax.com",
-    siteName: "Reda Alaarabi · whoax.com",
+    url: SITE_URL,
+    siteName: `Reda Alaarabi · ${SITE_DOMAIN}`,
     type: "website",
   },
   robots: {
@@ -68,7 +77,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={cn("dark h-full antialiased font-sans", unbounded.variable, plexMono.variable, generalSans.variable, geist.variable)}
+      className={cn("dark h-full antialiased font-sans", unbounded.variable, plexMono.variable, generalSans.variable, iosevkaTerm.variable, geist.variable)}
     >
       <head>
         <meta httpEquiv="X-Content-Type-Options" content="nosniff" />

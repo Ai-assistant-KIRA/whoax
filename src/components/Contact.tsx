@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { motion, useMotionValue, useSpring } from "motion/react";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
+import { SITE_DOMAIN } from "@/lib/siteConfig";
 import SectionLabel from "./SectionLabel";
 
 function MagneticCta() {
@@ -64,7 +65,7 @@ export default function Contact() {
         <span aria-hidden className="mx-3 text-voxel/40">
           ·
         </span>
-        <span>whoax.com</span>
+        <span>{SITE_DOMAIN}</span>
       </p>
 
       <ul className="mt-10 flex items-center gap-6">

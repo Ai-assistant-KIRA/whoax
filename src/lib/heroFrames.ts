@@ -1,3 +1,5 @@
+import { withBasePath } from "./siteConfig";
+
 /**
  * Hero dissolve frame sequence.
  * Source: 10s Kling render → `scripts/extract-frames.ps1` → 181 WebP frames at 18fps.
@@ -5,13 +7,13 @@
 export const FRAME_COUNT = 181;
 
 export const framePath = (index: number) =>
-  `/hero-sequence/frame-${String(index + 1).padStart(3, "0")}.webp`;
+  withBasePath(`/hero-sequence/frame-${String(index + 1).padStart(3, "0")}.webp`);
 
 /** Fully dissolved final frame — reduced-motion fallback. */
-export const HERO_STATIC_SRC = "/hero-static.webp";
+export const HERO_STATIC_SRC = withBasePath("/hero-static.webp");
 
 /** Short compressed loop — mobile / low-end fallback. */
-export const HERO_FALLBACK_VIDEO_SRC = "/hero-fallback.mp4";
+export const HERO_FALLBACK_VIDEO_SRC = withBasePath("/hero-fallback.mp4");
 
 type ProgressListener = (loaded: number, total: number) => void;
 
