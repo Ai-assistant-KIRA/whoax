@@ -584,10 +584,10 @@ export default function TerminalVideoShowcase({
           )}
 
           <a
-            href="mailto:reda@whoax.com"
+            href="mailto:redaalaarabi@gmail.com"
             className="px-2.5 py-1 border border-[#374145] bg-[#1c2225] text-[#f8f9e8] text-[12px] hover:border-[#cbe3b3] transition-colors cursor-pointer"
           >
-            reda@whoax.com
+            redaalaarabi@gmail.com
           </a>
         </div>
       </div>

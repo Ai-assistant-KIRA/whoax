@@ -2,7 +2,7 @@
 
 export const HERO_PANELS = [
   {
-    eyebrow: "Reda Alaarabi · whoax",
+    eyebrow: "Reda Alaarabi · Portfolio",
     title: ["Systems that ship in ", "days, not months."],
     accentIndex: 1,
     lede: "AI-first eCommerce growth engineering — Shopify & WooCommerce builds, performance media, and automation for DTC brands.",

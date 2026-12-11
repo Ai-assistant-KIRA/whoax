@@ -22,7 +22,7 @@ const VOICE_MODEL = "flux-cole-en"; // Deepgram Flux TTS: young American male, f
 const VOICE_EXPRESSIVITY = 1; // -2 calm .. 2 animated; 1 = upbeat. Beta: Deepgram only validates 0, so listen for glitches
 const VOICE_SPEED = 1.05;
 const GREETING = "Hey! You've reached Reda's assistant. What can I tell you about his work?";
-const LISTEN_KEYTERMS = ["whoax", "Reda", "Alaarabi", "Foody", "Shopify", "WooCommerce", "MCP", "Next.js"];
+const LISTEN_KEYTERMS = ["Reda", "Alaarabi", "Foody", "Shopify", "WooCommerce", "MCP", "Next.js"];
 
 // Near-field speaker gate. The caller sits close to the mic, so their voice is
 // clearly louder than the room. Audio below the gate is sent as silence, which
@@ -187,7 +187,7 @@ export default function VoiceAudioPreview({}: VoiceAudioPreviewProps) {
   const startCall = async () => {
     setErrorMessage(null);
     if (!tokenUrl) {
-      setErrorMessage("The voice assistant is offline right now. Email reda@whoax.com instead.");
+      setErrorMessage("The voice assistant is offline right now. Email redaalaarabi@gmail.com instead.");
       return;
     }
 
@@ -256,8 +256,8 @@ export default function VoiceAudioPreview({}: VoiceAudioPreviewProps) {
         setCallStatus("error");
         setErrorMessage(
           e instanceof Error && e.message === "busy"
-            ? "The assistant is busy right now. Try again in a minute, or email reda@whoax.com."
-            : "The voice assistant is offline right now. Email reda@whoax.com instead."
+            ? "The assistant is busy right now. Try again in a minute, or email redaalaarabi@gmail.com."
+            : "The voice assistant is offline right now. Email redaalaarabi@gmail.com instead."
         );
         endCall();
         return;
@@ -541,7 +541,7 @@ export default function VoiceAudioPreview({}: VoiceAudioPreviewProps) {
               { role: isAgent ? "agent" : "user", text, time: formatTime(elapsedSecRef.current) },
             ]);
           } else if (data.type === "Error") {
-            setErrorMessage(data.description || "The assistant hit a problem. Try the call again, or email reda@whoax.com.");
+            setErrorMessage(data.description || "The assistant hit a problem. Try the call again, or email redaalaarabi@gmail.com.");
           }
         } catch (e) {}
       };

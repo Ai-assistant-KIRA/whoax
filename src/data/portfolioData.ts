@@ -79,7 +79,7 @@ A short overview for business owners and hiring teams. Use the chapter buttons u
 * 00:37 AI phone assistants: answering on the first ring, qualifying callers and booking them into the calendar.
 * 00:46 The proof: 42+ systems shipped, with no middle managers involved.
 * 00:54 Staying ahead in 2026: real engineering instead of generic AI output.
-* 01:02 Get in touch: reda@whoax.com.
+* 01:02 Get in touch: redaalaarabi@gmail.com.
 
 [ HOW IT WAS MADE ]
 * Animated in Remotion and GSAP.
@@ -501,13 +501,13 @@ Foody is a restaurant website and staff admin built for that owner. The public s
 The 79-second film above is pitched at restaurant owners. It follows one owner from a half-empty Friday to a full room: the search, the PDF menu and the commission receipt, then the live site and the admin doing the work. I built it frame by frame in Remotion, with voiceover, music and about 50 sound effects from Epidemic Sound, mixed to the standard loudness for web video. The product footage comes from the live site; the delivery receipt is illustrative.
 
 [ LINKS ]
-* Live site: [foody.whoax.com](https://foody.whoax.com)`,
+* Portfolio showcase: [redaalaarabi.github.io/portfolio](https://redaalaarabi.github.io/portfolio/)`,
     meta: {
       client: "Product build for independent restaurants",
       timeline: "Live · 79-second showcase film",
       impact: "Direct menu, no delivery-app commission · Staff edits go live immediately · English and French",
       stack: ["React", "Vite", "Tailwind CSS", "Remotion", "Epidemic Sound"],
-      liveUrl: "https://foody.whoax.com",
+      liveUrl: SITE_URL,
       videoPreview: {
         src: "/projects/foody/foody-showcase.mp4",
         title: "Fill More Tables · Foody in 79 Seconds",
@@ -616,7 +616,7 @@ Press "call my AI assistant" above and ask about anything on this site. It's bui
       stack: ["Twilio", "Deepgram", "ElevenLabs", "LiveKit WebRTC", "Node.js", "REST APIs"],
       audioSample: {
         callerText: "Hi, can you tell me what Reda builds and how to get a quote?",
-        agentText: "He builds websites, online stores and AI phone assistants. For a quote, email reda at whoax dot com.",
+        agentText: "He builds websites, online stores and AI phone assistants. For a quote, email redaalaarabi at gmail dot com.",
         durationSec: 10,
       },
     },
@@ -749,7 +749,7 @@ To try it, switch the background to ASCII with the button in the bottom-right co
 I take fixed-price projects and monthly retainers: websites, web apps, store add-ons, phone assistants and marketing setups.
 
 [ REACH ME ]
-* Email: [reda@whoax.com](mailto:reda@whoax.com)
+* Email: [redaalaarabi@gmail.com](mailto:redaalaarabi@gmail.com)
 * LinkedIn: [linkedin.com/in/reda-alaarabi](https://www.linkedin.com/in/reda-alaarabi/)
 * GitHub: [github.com/redaalaarabi](https://github.com/redaalaarabi)
 * Website: [${SITE_DOMAIN}](${SITE_URL})
@@ -760,7 +760,7 @@ I take fixed-price projects and monthly retainers: websites, web apps, store add
 * Review and advice: code reviews, speed fixes and architecture advice for teams that want a second opinion.
 
 [ WHAT TO SEND ]
-Email reda@whoax.com with:
+Email redaalaarabi@gmail.com with:
 1. What you want built, what's broken, or the number you want to move.
 2. Your rough timeline.
 

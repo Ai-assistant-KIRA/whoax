@@ -20,7 +20,7 @@ export default function SiteHeader() {
               Reda Alaarabi
             </span>
             <span className="mt-px font-display text-[10px] uppercase tracking-[0.18em] text-paper/70">
-              whoax · growth
+              portfolio · engineering
             </span>
           </span>
         </a>

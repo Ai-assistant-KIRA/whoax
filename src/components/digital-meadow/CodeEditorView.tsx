@@ -464,7 +464,7 @@ export default function CodeEditorView({
             {/* Terminal Command Line Interface & File Navigation */}
             <div className="mt-8 pt-4 border-t border-[#374145] font-mono text-[12px] space-y-3">
               <div className="flex items-center gap-2 text-[#839e9a] select-none">
-                <span className="text-[#cbe3b3] font-bold">whoax@term:~$</span>
+                <span className="text-[#cbe3b3] font-bold">reda@portfolio:~$</span>
                 <span className="text-[#adc9bc]">keep reading</span>
               </div>
 

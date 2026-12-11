@@ -12,8 +12,8 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
 const ROLES = [
   {
     period: "2020–Present",
-    title: "Founder & Lead Growth Engineer",
-    org: "WHOAX",
+    title: "Independent Lead Engineer",
+    org: "Self-Employed · Remote",
     points: [
       "Revenue systems for 14 DTC brands — builds, feeds, SEO, and automation.",
       "Custom plugins and payment integrations that cut checkout friction.",

@@ -132,7 +132,7 @@ export default function SiteSidebar({
               className="flex items-center gap-1.5 text-[#d2bdf3] hover:text-[#f8f9e8] text-left truncate cursor-pointer"
             >
               <span className="text-[#cbe3b3] font-bold">$</span>
-              <span className="text-[12px] font-bold">whoax@term:~/tree</span>
+              <span className="text-[12px] font-bold">reda@portfolio:~/tree</span>
               <span className="inline-block w-1.5 h-3.5 bg-[#cbe3b3] animate-pulse ml-0.5" />
             </button>
 
@@ -279,11 +279,11 @@ export default function SiteSidebar({
           </div>
 
           <a
-            href="mailto:reda@whoax.com"
+            href="mailto:redaalaarabi@gmail.com"
             className="flex items-center gap-2 px-2 py-0.5 text-[#96b4aa] hover:text-[#f8f9e8] hover:bg-[#222a2e]"
           >
             <span className="text-[#cbe3b3]">$</span>
-            <span className="truncate">mail reda@whoax.com</span>
+            <span className="truncate">mail redaalaarabi@gmail.com</span>
           </a>
 
           <a

@@ -7,7 +7,7 @@ import { withBasePath } from "@/lib/siteConfig";
 
 interface ProjectGalleryProps {
   shots: GalleryShot[];
-  /** Host shown in the panel header, e.g. "foody.whoax.com". */
+  /** Host shown in the panel header, e.g. "redaalaarabi.github.io/portfolio". */
   source?: string;
 }
 
