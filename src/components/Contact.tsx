@@ -84,7 +84,7 @@ export default function Contact() {
         </li>
         <li>
           <a
-            href="https://github.com/Ai-assistant-KIRA"
+            href="https://github.com/redaalaarabi"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Reda Alaarabi on GitHub"

@@ -1,4 +1,4 @@
-export const SITE_DOMAIN = "ai-assistant-kira.github.io/redaalaarabi";
+export const SITE_DOMAIN = "redaalaarabi.github.io/portfolio";
 export const SITE_URL = `https://${SITE_DOMAIN}`;
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 

@@ -648,7 +648,7 @@ So I built a free, open-source bot that brings the store's numbers into team cha
 It replaces paid dashboard subscriptions, and the team can check the store from the chat app they already use without everyone needing full admin access.
 
 [ CODE ]
-* GitHub: [github.com/Ai-assistant-KIRA/shopify-discord-agent](https://github.com/Ai-assistant-KIRA/shopify-discord-agent)
+* GitHub: [github.com/redaalaarabi/shopify-discord-agent](https://github.com/redaalaarabi/shopify-discord-agent)
 * License: MIT
 * Built with Node.js, TypeScript, the Shopify Admin GraphQL API and Docker`,
     meta: {
@@ -656,7 +656,7 @@ It replaces paid dashboard subscriptions, and the team can check the store from 
       timeline: "Active and maintained",
       impact: "28 store commands · No subscription fees",
       stack: ["Node.js", "TypeScript", "Shopify GraphQL", "Docker"],
-      liveUrl: "https://github.com/Ai-assistant-KIRA/shopify-discord-agent",
+      liveUrl: "https://github.com/redaalaarabi/shopify-discord-agent",
     },
   },
 
@@ -751,7 +751,7 @@ I take fixed-price projects and monthly retainers: websites, web apps, store add
 [ REACH ME ]
 * Email: [reda@whoax.com](mailto:reda@whoax.com)
 * LinkedIn: [linkedin.com/in/reda-alaarabi](https://www.linkedin.com/in/reda-alaarabi/)
-* GitHub: [github.com/Ai-assistant-KIRA](https://github.com/Ai-assistant-KIRA)
+* GitHub: [github.com/redaalaarabi](https://github.com/redaalaarabi)
 * Website: [${SITE_DOMAIN}](${SITE_URL})
 
 [ WAYS TO WORK TOGETHER ]

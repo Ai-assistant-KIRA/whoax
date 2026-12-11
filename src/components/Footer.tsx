@@ -23,7 +23,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="https://github.com/Ai-assistant-KIRA"
+                href="https://github.com/redaalaarabi"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cursor-pointer transition-colors duration-300 hover:text-paper"

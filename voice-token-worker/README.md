@@ -17,4 +17,4 @@ Gives the site's voice assistant a 30-second Deepgram token so the real API key 
    ```
 4. Rebuild and publish the site.
 
-Only `https://ai-assistant-kira.github.io` and `http://localhost:3000` can get tokens, and each visitor is limited to 4 calls a minute. Edit `ALLOWED_ORIGINS` in `src/index.js` and the limit in `wrangler.toml` to change that.
+Only `https://redaalaarabi.github.io` and `http://localhost:3000` can get tokens, and each visitor is limited to 4 calls a minute. Edit `ALLOWED_ORIGINS` in `src/index.js` and the limit in `wrangler.toml` to change that.

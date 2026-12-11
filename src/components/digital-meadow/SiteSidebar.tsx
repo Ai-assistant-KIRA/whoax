@@ -297,13 +297,13 @@ export default function SiteSidebar({
           </a>
 
           <a
-            href="https://github.com/Ai-assistant-KIRA"
+            href="https://github.com/redaalaarabi"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-2 py-0.5 text-[#96b4aa] hover:text-[#f8f9e8] hover:bg-[#222a2e]"
           >
             <span className="text-[#cbe3b3]">$</span>
-            <span className="truncate">git github/Ai-assistant-KIRA</span>
+            <span className="truncate">git github/redaalaarabi</span>
           </a>
 
           <button
